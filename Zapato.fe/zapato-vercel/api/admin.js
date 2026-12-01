@@ -31,5 +31,5 @@ module.exports = (req, res) => {
   res.setHeader('Content-Type', 'text/html; charset=utf-8');
   res.setHeader('Cache-Control', 'no-store');
   res.setHeader('X-Robots-Tag', 'noindex, nofollow');
-  res.status(200).send(fs.readFileSync(path.join(process.cwd(), 'private', 'admin.html'), 'utf8'));
+  res.status(200).send(fs.readFileSync(path.join(__dirname, '..', 'private', 'admin.html'), 'utf8'));
 };
