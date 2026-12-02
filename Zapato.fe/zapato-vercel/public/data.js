@@ -1,12 +1,49 @@
-/* data.js — Zapato.Fe
-   Berisi semua perubahan dari Mode Edit (teks, produk, harga, foto, warna, kontak, bagian).
-   Cara memperbarui: buka situsmu dengan ?edit → ubah apa saja → klik "Ekspor" → "Unduh"
-   → ganti nama berkas hasil unduhan menjadi data.js → upload ke repo GitHub (timpa yang lama).
-   Kosong = tampilan bawaan dari index.html. */
+/* data.js — dibuat otomatis oleh Mode Edit (tombol Terbitkan). */
 window.KUSTOM = {
-  "teks": {},
-  "gambar": {},
-  "ikon": {},
-  "tema": {},
-  "toko": {}
+ "teks": {},
+ "gambar": {},
+ "ikon": {},
+ "tema": {
+  "aksen": "#fa5700",
+  "radius": 25
+ },
+ "toko": {
+  "nama": "Zapato.Fe",
+  "slogan": "DM to shine your pair · Yogyakarta",
+  "judul": "Zapato.Fe — Cuci & Perawatan Sepatu, Yogyakarta",
+  "wa": "6285864737804",
+  "gratisOngkirMin": 250000,
+  "peta": "https://maps.app.goo.gl/LgGrBw9JYX1njKMy8",
+  "ongkir": [
+   {
+    "kota": "Antar sendiri ke tempat",
+    "biaya": 0,
+    "tanya": false
+   },
+   {
+    "kota": "Kota Yogyakarta (jemput-antar)",
+    "biaya": 20000,
+    "tanya": false
+   },
+   {
+    "kota": "Sleman (jemput-antar)",
+    "biaya": 25000,
+    "tanya": false
+   },
+   {
+    "kota": "Bantul (jemput-antar)",
+    "biaya": 25000,
+    "tanya": false
+   },
+   {
+    "kota": "Area lain (cek via chat)",
+    "biaya": 0,
+    "tanya": true
+   }
+  ]
+ },
+ "bagian": {
+  "matahari": true
+ },
+ "lokasi": {}
 };
