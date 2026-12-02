@@ -28,8 +28,18 @@ module.exports = (req, res) => {
     res.status(401).send('Perlu login admin.');
     return;
   }
+  // cari admin.html: coba lokasi relatif terhadap file ini dulu, lalu folder kerja
+  const kandidat = [
+    path.join(__dirname, '..', 'private', 'admin.html'),
+    path.join(process.cwd(), 'private', 'admin.html')
+  ];
+  const berkas = kandidat.find((p) => fs.existsSync(p));
+  if (!berkas) {
+    res.status(500).send('admin.html tidak ditemukan. Dicari di: ' + kandidat.join(' | '));
+    return;
+  }
   res.setHeader('Content-Type', 'text/html; charset=utf-8');
   res.setHeader('Cache-Control', 'no-store');
   res.setHeader('X-Robots-Tag', 'noindex, nofollow');
-  res.status(200).send(fs.readFileSync(path.join(process.cwd(), 'private', 'admin.html'), 'utf8'));
+  res.status(200).send(fs.readFileSync(berkas, 'utf8'));
 };
