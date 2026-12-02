@@ -4,16 +4,15 @@ window.KUSTOM = {
  "gambar": {},
  "ikon": {},
  "tema": {
-  "aksen": "#fa5700",
-  "radius": 25
+  "aksen": "#d48a00"
  },
  "toko": {
   "nama": "Zapato.Fe",
   "slogan": "DM to shine your pair · Yogyakarta",
   "judul": "Zapato.Fe — Cuci & Perawatan Sepatu, Yogyakarta",
-  "wa": "6285864737804",
-  "gratisOngkirMin": 100000,
-  "peta": "https://maps.app.goo.gl/LgGrBw9JYX1njKMy8",
+  "wa": "6287800169959",
+  "gratisOngkirMin": 150000,
+  "peta": "https://www.google.com/maps/search/?api=1&query=Zapato.Fe+Yogyakarta",
   "ongkir": [
    {
     "kota": "Antar sendiri ke tempat",
@@ -42,8 +41,6 @@ window.KUSTOM = {
    }
   ]
  },
- "bagian": {
-  "matahari": true
- },
+ "bagian": {},
  "lokasi": {}
 };
