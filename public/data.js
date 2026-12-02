@@ -22,17 +22,17 @@ window.KUSTOM = {
    },
    {
     "kota": "Kota Yogyakarta (jemput-antar)",
-    "biaya": 15000,
+    "biaya": 20000,
     "tanya": false
    },
    {
     "kota": "Sleman (jemput-antar)",
-    "biaya": 20000,
+    "biaya": 25000,
     "tanya": false
    },
    {
     "kota": "Bantul (jemput-antar)",
-    "biaya": 20000,
+    "biaya": 25000,
     "tanya": false
    },
    {
