@@ -4,7 +4,7 @@ window.KUSTOM = {
  "gambar": {},
  "ikon": {},
  "tema": {
-  "aksen": "#fa5700",
+  "aksen": "#18448c",
   "radius": 25
  },
  "toko": {
@@ -22,17 +22,17 @@ window.KUSTOM = {
    },
    {
     "kota": "Kota Yogyakarta (jemput-antar)",
-    "biaya": 20000,
+    "biaya": 15000,
     "tanya": false
    },
    {
     "kota": "Sleman (jemput-antar)",
-    "biaya": 25000,
+    "biaya": 20000,
     "tanya": false
    },
    {
     "kota": "Bantul (jemput-antar)",
-    "biaya": 25000,
+    "biaya": 20000,
     "tanya": false
    },
    {
