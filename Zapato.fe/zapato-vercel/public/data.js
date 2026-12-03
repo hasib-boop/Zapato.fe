@@ -4,7 +4,7 @@ window.KUSTOM = {
  "gambar": {},
  "ikon": {},
  "tema": {
-  "aksen": "#a4cd4c",
+  "aksen": "#8c4ccd",
   "radius": 25
  },
  "toko": {
